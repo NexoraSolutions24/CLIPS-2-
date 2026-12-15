@@ -27,3 +27,4 @@ Grupos: VD = datos · VL = listas · VJ = juegos.
 | VJ13 | ¿Das en el centro? Solo los de buen pulso 🎯 | [Descargar](https://github.com/NexoraSolutions24/CLIPS-2-/raw/main/VJ13/VJ13.mp4) | [portada](https://github.com/NexoraSolutions24/CLIPS-2-/raw/main/VJ13/VJ13_portada.png) |
 | VL01 | 7 cosas que nadie te contó en la universidad | [Descargar](https://github.com/NexoraSolutions24/CLIPS-2-/raw/main/VL01/VL01.mp4) | [portada](https://github.com/NexoraSolutions24/CLIPS-2-/raw/main/VL01/VL01_portada.png) |
 | VL02 | 7 cosas que tus padres nunca te dijeron | [Descargar](https://github.com/NexoraSolutions24/CLIPS-2-/raw/main/VL02/VL02.mp4) | [portada](https://github.com/NexoraSolutions24/CLIPS-2-/raw/main/VL02/VL02_portada.png) |
+| VQ01 | ¿Verdad o mito? Casi nadie acierta las 4 🧠 | [Descargar](https://github.com/NexoraSolutions24/CLIPS-2-/raw/main/VQ01/VQ01.mp4) | [portada](https://github.com/NexoraSolutions24/CLIPS-2-/raw/main/VQ01/VQ01_portada.png) |
