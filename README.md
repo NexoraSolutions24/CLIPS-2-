@@ -2,10 +2,11 @@
 
 Toca **Descargar** en el móvil: el vídeo se baja a tu carpeta de Descargas.
 
-Grupos: VD = datos · VL = listas · VJ = juegos.
+Grupos: VD = datos · VL = listas · VJ = juegos · VQ = quiz · LA = vídeos largos (YouTube).
 
 | Vídeo | Título | Descargar | Portada |
 |---|---|---|---|
+| LA1 | Cómo hacemos vídeos con IA (y qué NO paga YouTube) — método completo | [Descargar](https://github.com/NexoraSolutions24/CLIPS-2-/raw/main/LA1/LA1.mp4) | [portada](https://github.com/NexoraSolutions24/CLIPS-2-/raw/main/LA1/LA1_portada.png) |
 | VD01C | La mujer que decía parir conejos (y engañó al cirujano del rey) | [Descargar](https://github.com/NexoraSolutions24/CLIPS-2-/raw/main/VD01C/VD01C.mp4) | [portada](https://github.com/NexoraSolutions24/CLIPS-2-/raw/main/VD01C/VD01C_portada.png) |
 | VD02 | La ola de melaza que mató a 21 personas en Boston | [Descargar](https://github.com/NexoraSolutions24/CLIPS-2-/raw/main/VD02/VD02.mp4) | [portada](https://github.com/NexoraSolutions24/CLIPS-2-/raw/main/VD02/VD02_portada.png) |
 | VD03 | El descuido que llevó a la penicilina | [Descargar](https://github.com/NexoraSolutions24/CLIPS-2-/raw/main/VD03/VD03.mp4) | [portada](https://github.com/NexoraSolutions24/CLIPS-2-/raw/main/VD03/VD03_portada.png) |
